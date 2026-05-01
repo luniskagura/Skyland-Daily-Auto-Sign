@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # skyland-auto-sign
 
 明日方舟森空岛一键签到脚本，基于python
@@ -268,3 +269,6 @@ SC3_UID（可选）: 若不填会从SC3_SENDKEY自动解析。（形如 12345）
 2024.9.10 森空岛登入接口引入了数美接口，请求头必须传递dId参数，导致无法正常登陆
 
 现已解决，具体实现看`SecuritySm.py`文件
+=======
+# Skyland-Daily-Auto-Sign
+>>>>>>> 24cb9ca00bed1d46ba508b52033dc8a83851b39a
